@@ -68,14 +68,22 @@ header{
     100% { margin-top: 160px; }
 }
 
+.block{
+    width: 60vw;
+    height: 700px; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+}
 .info_picture {
     width: 32vw;
     height: 300px;
     border: 2px solid rgb(100, 81, 175); 
     border-radius: 20px;
-    margin-left: 200px;
-    animation: moveMargin 3.5s ease-in-out infinite;
+    /*animation: moveMargin 3.5s ease-in-out infinite;*/
+    
 }
+
 .main{
     display:flex;
     height: 676px;
